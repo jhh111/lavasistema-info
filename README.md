@@ -47,7 +47,7 @@ LavaSistema elimina estos 3 problemas desde el primer día.
 - 📝 **Solo ve lo necesario** — No tiene acceso a reportes ni precios
 
 ### Para el negocio
-- 🔒 **Datos encriptados** — SSL + base de datos aislada por autolavado
+- 🔒 **Protección de datos** — Conexiones HTTPS y controles de acceso por autolavado
 - 🌐 **Sin instalación** — Funciona en el navegador, no necesita descargar nada
 - 💳 **Pago con tarjeta** — Suscripción mensual o anual vía Stripe
 
@@ -71,21 +71,13 @@ Todos los precios están en **pesos mexicanos (MXN)** e incluyen IVA.
 
 **Business:** Todo lo del Profesional + hasta 25 empleados, dispositivos ilimitados, exportación CSV, multi-sucursal (próximamente), soporte dedicado.
 
-## Tecnología
+## Tecnología y seguridad
 
-| Componente | Tecnología |
-|------------|-----------|
-| Frontend | Next.js 16 (App Router) |
-| UI | shadcn/ui + Tailwind CSS |
-| Base de datos | Neon Postgres (Drizzle ORM) |
-| Autenticación | JWT personalizado (jose + bcryptjs) |
-| Pagos | Stripe (suscripciones, Checkout, Customer Portal) |
-| Hosting | Vercel (auto-deploy desde GitHub) |
-| Dominio | lavasistema.com |
+LavaSistema es una aplicación web en la nube. Para reducir exposición innecesaria, los detalles internos de proveedores, bibliotecas, autenticación y despliegue se mantienen fuera de este repositorio público.
 
 ### Arquitectura multi-tenant
 
-Cada autolavado es un **tenant** independiente con datos completamente aislados. El sistema usa una base de datos compartida con `tenant_id` en cada tabla, garantizando que ningún autolavado pueda ver datos de otro.
+LavaSistema está diseñado para separar lógicamente la información de cada autolavado mediante controles de autenticación, autorización y contexto de tenant. La eficacia de estos controles debe verificarse en la implementación privada y mediante pruebas de aislamiento; la sola presencia de un identificador de tenant no se considera una garantía de seguridad.
 
 ## Mercado
 
