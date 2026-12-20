@@ -1,115 +1,43 @@
 # LavaSistema
 
-**Software de gestión para autolavados en México.**
+[LavaSistema](https://lavasistema.com/) es un software para autolavados en México. El equipo registra lavados y cobros desde el celular. El dueño puede revisar las ventas, hacer el corte de caja y compartir el resumen mensual con su contador.
 
-Controla ventas, empleados, clientes y reportes desde cualquier dispositivo — sin estar presente en tu negocio.
+## Un turno de ejemplo
 
-🌐 [lavasistema.com](https://lavasistema.com)
+1. **Al recibir el auto**, abre Nueva orden y elige Venta rápida sin registrar cliente. Selecciona el servicio y revisa el importe. También puedes buscar un cliente frecuente por placa.
+2. **Al cobrar**, registra el importe y la forma de pago. El banco o la terminal del negocio procesa las transferencias o los pagos con tarjeta.
+3. **Al cerrar**, compara el efectivo contado con el esperado. Si cobraste $700 en efectivo y $300 por transferencia, tus cobros suman $1,000. Al cajón entraron $700.
+4. **Al terminar el mes**, abre Mi mes para revisar los totales y compartir el resumen.
 
----
+Practica el [corte de caja con un ejemplo en pesos](https://lavasistema.com/corte-de-caja-para-autolavados) o consulta cómo funciona el [punto de venta en el celular](https://lavasistema.com/punto-de-venta-para-autolavados).
 
-## ¿Qué es LavaSistema?
+## Herramientas gratuitas
 
-LavaSistema es una plataforma SaaS (Software como Servicio) diseñada **exclusivamente para autolavados** en México. Permite a los dueños de autolavados:
+| Necesidad | Recurso |
+| --- | --- |
+| Dejar la libreta | [Cómo organizar el primer turno con tres autos](https://lavasistema.com/guias/administrar-autolavado-pequeno) |
+| Preparar las cuentas del mes | [Plantilla para Excel y ejemplo de venta cobrada al mes siguiente](https://lavasistema.com/guias/ventas-mensuales-autolavado) |
+| Calcular cuántos autos cubren los gastos | [Calculadora de rentabilidad y punto de equilibrio](https://lavasistema.com/guias/rentabilidad-autolavado) |
+| Ofrecer horarios a clientes | [Cómo compartir citas por WhatsApp o QR y atender llegadas sin cita](https://lavasistema.com/guias/citas-whatsapp-autolavado) |
+| Medir el trabajo administrativo | [Calculadora de tiempo](https://lavasistema.com/calculadora-tiempo-autolavado) |
 
-- **Registrar cada lavado** con fecha, hora, empleado y monto exacto
-- **Controlar empleados** — cada uno opera con su propia cuenta
-- **Ver reportes en tiempo real** desde su celular, sin pisar el negocio
-- **Detectar faltantes de caja** comparando lavados registrados vs. efectivo recibido
-- **Conocer qué servicios generan más dinero** y qué empleado produce más
-- **Llevar historial de clientes** con placa, vehículo y visitas anteriores
+## Planes para México
 
-## El problema que resolvemos
+Precios regulares en pesos mexicanos por autolavado, con IVA incluido.
 
-El **93% de los autolavados en México** no usa ningún sistema digital. Operan con libreta, calculadora y confianza. Esto genera:
+| Plan | Mensual | Anual |
+| --- | ---: | ---: |
+| Básico | $299 | $2,500 |
+| Profesional | $599 | $5,990 |
+| Business | $999 | $9,990 |
 
-| Problema | Impacto |
-|----------|---------|
-| **Robo hormiga** | Empleados que no registran lavados o reportan montos menores. Pérdidas de $2,000 a $8,000 MXN/mes. |
-| **Dependencia del dueño** | El dueño trabaja 12 horas diarias, 6 días a la semana, porque no puede dejar el negocio solo. |
-| **Cero visibilidad** | No saben cuántos autos lavan al día, qué servicio es más rentable, ni qué empleado vende más. |
+Básico incluye una cuenta para el dueño y otra para un empleado, hasta diez servicios y dos dispositivos móviles. Revisa las [promociones, funciones y límites vigentes](https://lavasistema.com/precios).
 
-LavaSistema elimina estos 3 problemas desde el primer día.
+## Acceso y ayuda
 
-## Características principales
+- [Probar 14 días sin tarjeta](https://lavasistema.com/registro)
+- [App para iPhone y iPad](https://apps.apple.com/mx/app/lavasistema/id6762526497)
+- [App para Android](https://play.google.com/store/apps/details?id=com.calledos.lavasistema)
+- [WhatsApp de LavaSistema](https://wa.me/525540063749) · [Correo de ayuda](mailto:justin@virtech.mx)
 
-### Para el dueño
-- 📊 **Dashboard en tiempo real** — Ventas del día, semana y mes con gráficas
-- 👥 **Reporte por empleado** — Quién lavó más autos y cuánto generó
-- 🔔 **Alertas de discrepancia** — Notificación cuando la caja no cuadra
-- 📱 **Acceso desde cualquier lugar** — Celular, tablet o computadora
-- 📈 **Servicio más vendido** — Sabe qué lavados generan más dinero
-- 📋 **Exportación CSV** — Datos listos para tu contador
-
-### Para el empleado
-- ⚡ **Registro en 30 segundos** — Cliente, servicio, monto. Listo.
-- 🚗 **Búsqueda por placa** — Encuentra al cliente recurrente al instante
-- 📝 **Solo ve lo necesario** — No tiene acceso a reportes ni precios
-
-### Para el negocio
-- 🔒 **Protección de datos** — Conexiones HTTPS y controles de acceso por autolavado
-- 🌐 **Sin instalación** — Funciona en el navegador, no necesita descargar nada
-- 💳 **Pago con tarjeta** — Suscripción mensual o anual vía Stripe
-
-## Planes y precios
-
-Todos los precios están en **pesos mexicanos (MXN)** e incluyen IVA.
-
-| Plan | Mensual | Anual (2 meses gratis) | Ideal para |
-|------|---------|----------------------|------------|
-| **Básico** | $299/mes | $249/mes ($2,990/año) | Dueño que maneja todo solo |
-| **Profesional** | $599/mes | $499/mes ($5,990/año) | Autolavado con empleados |
-| **Business** | $999/mes | $832/mes ($9,990/año) | Más de una sucursal |
-
-**Prueba gratuita de 14 días** sin necesidad de tarjeta de crédito.
-
-### ¿Qué incluye cada plan?
-
-**Básico:** Registro de lavados, hasta 5 servicios, reporte diario, 1 usuario, soporte por WhatsApp.
-
-**Profesional:** Todo lo del Básico + servicios ilimitados, hasta 10 empleados con cuenta propia, reportes avanzados con gráficas, historial de clientes, alertas de discrepancia de caja, soporte prioritario.
-
-**Business:** Todo lo del Profesional + hasta 25 empleados, dispositivos ilimitados, exportación CSV, multi-sucursal (próximamente), soporte dedicado.
-
-## Tecnología y seguridad
-
-LavaSistema es una aplicación web en la nube. Para reducir exposición innecesaria, los detalles internos de proveedores, bibliotecas, autenticación y despliegue se mantienen fuera de este repositorio público.
-
-### Arquitectura multi-tenant
-
-LavaSistema está diseñado para separar lógicamente la información de cada autolavado mediante controles de autenticación, autorización y contexto de tenant. La eficacia de estos controles debe verificarse en la implementación privada y mediante pruebas de aislamiento; la sola presencia de un identificador de tenant no se considera una garantía de seguridad.
-
-## Mercado
-
-- **+24,000 autolavados registrados** en México (INEGI/DENUE)
-- **Solo el 7%** usa algún tipo de sistema digital
-- Parque vehicular de **38+ millones de vehículos** creciendo al 5.4% anual
-- Mercado proyectado en **$1,000 millones de dólares** para 2029
-
-## Capturas de pantalla
-
-| Vista | Descripción |
-|-------|------------|
-| Landing page | Página principal con información del producto y precios |
-| Dashboard | Panel de control con ventas del día, gráficas y métricas |
-| Órdenes | Lista de lavados con filtros por estado y fecha |
-| Nueva orden | Wizard de 3 pasos: cliente → servicios → confirmar |
-| Reportes | Gráficas de ingresos, desglose por servicio y empleado |
-| Clientes | Registro con placa, vehículo e historial de visitas |
-| Configuración | Gestión de suscripción y perfil del negocio |
-
-## Contacto
-
-- 🌐 **Sitio web:** [lavasistema.com](https://lavasistema.com)
-- 💬 **WhatsApp:** [+52 55 4006 3749](https://wa.me/525540063749)
-- 📧 **Email:** justin@virtech.mx
-
-## Legal
-
-- [Términos y condiciones](https://lavasistema.com/terminos)
-- [Aviso de privacidad](https://lavasistema.com/privacidad)
-- [Política de reembolsos](https://lavasistema.com/reembolsos)
-
----
-
-Hecho en México 🇲🇽 por [Calle Dos Development](https://virtech.mx)
+[Términos de uso](https://lavasistema.com/terminos) · [Aviso de privacidad](https://lavasistema.com/privacidad) · [Reembolsos](https://lavasistema.com/reembolsos)
